@@ -11,20 +11,13 @@ import unittest
 
 # Agar package parfum_app bisa diimpor dari folder tests.
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+from data_uji import data_contoh
 from parfum_app.models import Parfum
 from parfum_app.services import ParfumService, hitung_total, status_stok
 from parfum_app.storage import PenyimpananCSV
 from parfum_app.validasi import validasi_parfum
-
-
-def data_contoh(**ubah):
-    """Buat dict data parfum valid; nilai bisa diubah lewat keyword argument."""
-    data = {"id": 1, "nama": "Tes", "merek": "Merek", "kategori_aroma": "Fresh",
-            "deskripsi_aroma": "x", "harga": 10000, "ukuran_ml": 100,
-            "tahun_masuk": 2026, "stok_indomaret": 20, "stok_alfamart": 5}
-    data.update(ubah)
-    return data
 
 
 class TestDasar(unittest.TestCase):
