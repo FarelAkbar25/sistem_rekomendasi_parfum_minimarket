@@ -1,0 +1,16 @@
+id,nama,merek,kategori_aroma,deskripsi_aroma,harga,ukuran_ml,tahun_masuk,stok_indomaret,stok_alfamart
+1,Fresh Breeze Sport,AquaNara,Fresh,Segar dan ringan seperti angin pagi setelah olahraga,22000,100,2026,45,12
+2,Cool Mint Splash,AquaNara,Fresh,Mint dingin yang menyegarkan untuk aktivitas siang hari,18000,60,2026,8,35
+3,Ocean Drive,Biruma,Aquatic,Aroma laut yang bersih dengan sentuhan musk lembut,28000,100,2026,30,28
+4,Blue Lagoon,Biruma,Aquatic,Nuansa air dan lumut tipis yang tenang,25000,80,2025,0,15
+5,Citrus Morning,Zesta,Citrus,Jeruk lemon dan bergamot yang ceria,19000,60,2026,50,40
+6,Orange Zest,Zesta,Citrus,Kulit jeruk manis yang energik dan awet untuk harian,21000,75,2026,12,5
+7,Rose Petal,Lavira,Floral,Mawar lembut dengan sentuhan melati yang feminin,30000,100,2026,22,38
+8,Jasmine Dream,Lavira,Floral,Melati harum dengan dasar musk yang hangat,27000,75,2025,35,9
+9,Sakura Bloom,Lavira,Floral,Bunga sakura manis dan ringan,24000,60,2026,6,0
+10,Dark Oak,Woodsy,Woody,Kayu oak hangat dengan jejak cedar yang maskulin,35000,100,2026,40,33
+11,Sandal Noir,Woodsy,Woody,Cendana lembut dan tegas untuk acara malam,38000,100,2025,14,20
+12,Vanilla Cream,Manisa,Sweet,Vanila lembut dan creamy yang menenangkan,20000,60,2026,28,31
+13,Caramel Kiss,Manisa,Sweet,Karamel manis dengan hint susu yang gurih,23000,75,2026,3,26
+14,Berry Candy,Manisa,Sweet,Campuran stroberi dan permen buah yang playful,17000,50,2026,60,44
+15,Green Tea Fresh,AquaNara,Fresh,Teh hijau bersih yang menenangkan dan tidak menyengat,26000,100,2026,18,22
