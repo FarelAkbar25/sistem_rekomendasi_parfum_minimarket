@@ -1,16 +1,57 @@
-id,nama,merek,kategori_aroma,deskripsi_aroma,harga,ukuran_ml,tahun_masuk,stok_indomaret,stok_alfamart
-1,Fresh Breeze Sport,AquaNara,Fresh,Segar dan ringan seperti angin pagi setelah olahraga,22000,100,2026,45,12
-2,Cool Mint Splash,AquaNara,Fresh,Mint dingin yang menyegarkan untuk aktivitas siang hari,18000,60,2026,8,35
-3,Ocean Drive,Biruma,Aquatic,Aroma laut yang bersih dengan sentuhan musk lembut,28000,100,2026,30,28
-4,Blue Lagoon,Biruma,Aquatic,Nuansa air dan lumut tipis yang tenang,25000,80,2025,0,15
-5,Citrus Morning,Zesta,Citrus,Jeruk lemon dan bergamot yang ceria,19000,60,2026,50,40
-6,Orange Zest,Zesta,Citrus,Kulit jeruk manis yang energik dan awet untuk harian,21000,75,2026,12,5
-7,Rose Petal,Lavira,Floral,Mawar lembut dengan sentuhan melati yang feminin,30000,100,2026,22,38
-8,Jasmine Dream,Lavira,Floral,Melati harum dengan dasar musk yang hangat,27000,75,2025,35,9
-9,Sakura Bloom,Lavira,Floral,Bunga sakura manis dan ringan,24000,60,2026,6,0
-10,Dark Oak,Woodsy,Woody,Kayu oak hangat dengan jejak cedar yang maskulin,35000,100,2026,40,33
-11,Sandal Noir,Woodsy,Woody,Cendana lembut dan tegas untuk acara malam,38000,100,2025,14,20
-12,Vanilla Cream,Manisa,Sweet,Vanila lembut dan creamy yang menenangkan,20000,60,2026,28,31
-13,Caramel Kiss,Manisa,Sweet,Karamel manis dengan hint susu yang gurih,23000,75,2026,3,26
-14,Berry Candy,Manisa,Sweet,Campuran stroberi dan permen buah yang playful,17000,50,2026,60,44
-15,Green Tea Fresh,AquaNara,Fresh,Teh hijau bersih yang menenangkan dan tidak menyengat,26000,100,2026,18,22
+nama,merek,jenis,gender,aroma,ukuran_ml,harga_indomaret,harga_alfamart,indomaret,alfamart,sumber,catatan_aroma
+Casablanca Spray Cologne Homme Aqua,Casablanca,Spray Cologne,Pria,Aquatic,100,24900,25400,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026 (kecocokan produk Alfamart perlu dicek)",
+Posh Men Eau De Toilette Black Suit,Posh,Eau De Toilette,Pria,,100,24800,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026",
+Romano Eau De Parfum Attitude,Romano,Eau De Parfum,Pria,,100,53000,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026",
+Gatsby Eau De Parfum Bold Star Code,Gatsby,Eau De Parfum,Pria,,75,37900,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026",
+Napoleon Homme Eau De Toilette Marlboro Nero,Napoleon,Eau De Toilette,Pria,,100,48800,54200,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Bellagio Homme Spray Cologne Sport Blu,Bellagio,Spray Cologne,Pria,,100,31400,31500,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026 (kecocokan produk Alfamart perlu dicek)",
+Napoleon Eau De Parfum Navy,Napoleon,Eau De Parfum,Pria,,65,30500,32000,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026","Top: Lavender, Lemon; Middle: Lavender, Apple; Bottom: Patchouli, Vanilla, Vetiver"
+Napoleon Eau De Parfum Red Vibes,Napoleon,Eau De Parfum,,,65,30900,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026","Top: Lemon, Bergamot; Middle: Jasmine, Lime; Bottom: Musk, Rock Rose"
+Gatsby Eau De Parfum Blue Air Code,Gatsby,Eau De Parfum,Pria,,75,38600,38500,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Bellagio Homme Eau De Toilette Rave Culture,Bellagio,Eau De Toilette,Pria,,50,24000,28500,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Posh Men Eau De Toilette Blue Gravity,Posh,Eau De Toilette,Pria,,100,24800,24900,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026 (kecocokan produk Alfamart perlu dicek)",
+Vitalis Eau De Parfum Men Morning Run,Vitalis,Eau De Parfum,Pria,,100,38300,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026",
+Romano Eau De Parfum Grandiose,Romano,Eau De Parfum,Pria,,100,61500,50500,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026 (kecocokan produk Alfamart perlu dicek)",
+Xchange Extrait De Parfum Noir Absolute,Xchange,Extrait De Parfum,Pria,,50,41900,45900,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Xchange Extrait De Parfum Aqua Myth,Xchange,Extrait De Parfum,Pria,Aquatic,50,43900,33500,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Casablanca Eau De Parfum Challenger,Casablanca,Eau De Parfum,Pria,,50,25900,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026",
+Posh Body Spray Perfumed Men Blue Everest,Posh,Body Spray,Pria,,150,21500,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026",
+Posh Body Spray Perfumed Men Aqua Frost,Posh,Body Spray,Pria,Aquatic,150,21500,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026",
+Morris Eau De Parfum White Edition Fresh,Morris,Eau De Parfum,Pria,Fresh,100,43500,49300,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Romano Eau De Parfum Zenith,Romano,Eau De Parfum,Pria,,50,36900,37500,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Braven Eau De Parfum For Men Cool Water,Braven,Eau De Parfum,Pria,Aquatic,100,45500,42500,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Braven Eau De Parfum For Men Oud Wood,Braven,Eau De Parfum,Pria,Woody,100,45500,41500,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Braven Extrait De Parfum Aqua,Braven,Extrait De Parfum,Pria,Aquatic,100,68500,65500,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Kahf Eau De Toilette Humbling Forest,Kahf,Eau De Toilette,Pria,,35,89900,72900,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Gatsby Eau De Toilette White Up Blanc Wood,Gatsby,Eau De Toilette,Pria,Woody,50,39700,32900,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Morris Extrait De Parfum Blue Elixir,Morris,Extrait De Parfum,Pria,,100,65100,62900,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Bellagio Homme Eau De Parfum Darker Blue,Bellagio,Eau De Parfum,Pria,,50,37500,38000,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026 (kecocokan produk Alfamart perlu dicek)",
+Theory Extrait De Parfum Royal Oud,Theory,Extrait De Parfum,,Woody,40,47700,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026",
+Morris Eau De Parfum Black Edition Woody,Morris,Eau De Parfum,Pria,Woody,100,48500,29900,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Bellagio Homme Extrait De Parfum Golden Oud,Bellagio,Extrait De Parfum,Pria,Woody,30,51500,49900,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026 (kecocokan produk Alfamart perlu dicek)",
+Theory Extrait De Parfum Midnight Wave,Theory,Extrait De Parfum,,,40,47700,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026",
+Morris Eau De Parfum Travel Metropolis,Morris,Eau De Parfum,Pria,,100,45300,45400,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026 (kecocokan produk Alfamart perlu dicek)",
+Braven Extrait De Parfum Tobacco,Braven,Extrait De Parfum,Pria,,100,68500,65500,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026 (kecocokan produk Alfamart perlu dicek)",
+Morris Eau De Parfum Black Edition Aquatic,Morris,Eau De Parfum,Pria,Aquatic,100,48500,51100,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Gatsby Eau De Toilette White Up Sky Reflection,Gatsby,Eau De Toilette,Pria,,50,39700,32900,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026",
+Bellagio Homme Eau De Parfum Black Shadow,Bellagio,Eau De Parfum,Pria,,50,37500,38000,Tersedia,Tersedia,"Klik Indomaret & Alfagift, 3 Des 2026 (kecocokan produk Alfamart perlu dicek)",
+Kahf Eau De Toilette Invigorating Waterfall,Kahf,Eau De Toilette,Pria,,35,89900,,Tersedia,Tidak diamati,"Klik Indomaret, 3 Des 2026",
+Morris Eau De Parfum Pria Vetiver Grey,Morris,Eau De Parfum,Pria,,0,,49000,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Kahf Eau De Toilette Pria Revered Oud,Kahf,Eau De Toilette,Pria,Woody,35,,72900,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Kahf Eau De Toilette Pria True Brotherhood,Kahf,Eau De Toilette,Pria,,0,,72900,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Hose Eau De Parfum Pria Grey,Hose,Eau De Parfum,Pria,,50,,43900,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026",
+Hose Eau De Parfum Pria Black Oud,Hose,Eau De Parfum,Pria,Woody,50,,43900,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026",
+Hose Eau De Parfum Pria Blue Supreme,Hose,Eau De Parfum,Pria,,50,,33500,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Hose Eau De Parfum Pria Coco Wood,Hose,Eau De Parfum,Pria,Woody,50,,43900,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026",
+Gatsby Extrait De Parfum Pria Edge,Gatsby,Extrait De Parfum,Pria,,50,,58400,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Gatsby Extrait De Parfum Pria Off Beat,Gatsby,Extrait De Parfum,Pria,,0,,58400,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Scarlett Extrait De Parfum Pria Alive,Scarlett,Extrait De Parfum,Pria,,30,,59900,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Fyne Extrait De Parfum Pria Amber,Fyne,Extrait De Parfum,Pria,,0,,60500,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Romano Cologne Pria Force,Romano,Spray Cologne,Pria,,100,,60000,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026",
+Posh Men Eau De Parfum Pria Red Bullet,Posh,Eau De Parfum,Pria,,0,,31500,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Xchange Extrait De Parfum Pria Terra,Xchange,Extrait De Parfum,Pria,,0,,49900,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Posh Men Body Spray Pria Cool Blue,Posh,Body Spray,Pria,,150,,25900,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026",
+Posh Men Body Spray Pria Red Extreme,Posh,Body Spray,Pria,,150,,22400,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026 (nama terpotong di layar)",
+Vitalis Eau De Parfum Glam Slay,Vitalis,Eau De Parfum,,,50,,35500,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026",
+Vitalis Eau De Parfum Juicy Luxe,Vitalis,Eau De Parfum,,,50,,35500,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026",
+Vitalis Eau De Parfum Extra Bloom,Vitalis,Eau De Parfum,,,50,,31900,Tidak diamati,Tersedia,"Alfagift, 3 Des 2026",

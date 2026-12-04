@@ -2,9 +2,15 @@
 
 
 def data_contoh(**ubah):
-    """Buat dict data parfum valid; nilai bisa diubah lewat keyword argument."""
-    data = {"id": 1, "nama": "Tes", "merek": "Merek", "kategori_aroma": "Fresh",
-            "deskripsi_aroma": "x", "harga": 10000, "ukuran_ml": 100,
-            "tahun_masuk": 2026, "stok_indomaret": 20, "stok_alfamart": 5}
+    """Buat dict data parfum valid; nilai bisa diubah lewat keyword argument.
+
+    Argumen `harga` dipakai sebagai singkatan untuk `harga_indomaret`.
+    """
+    data = {"nama": "Tes", "merek": "Merek", "jenis": "Eau De Parfum", "gender": "Pria",
+            "aroma": "Fresh", "ukuran_ml": 100, "harga_indomaret": 40000,
+            "harga_alfamart": "", "indomaret": "Tersedia", "alfamart": "Belum dicek",
+            "sumber": "uji", "catatan_aroma": ""}
+    if "harga" in ubah:
+        data["harga_indomaret"] = ubah.pop("harga")
     data.update(ubah)
     return data

@@ -3,10 +3,10 @@
 Seluruh operasi file memakai context manager `with open()`.
 """
 
-import csv
-import os
+import csv  # library bawaan Python untuk membaca/menulis file CSV
+import os   # library bawaan Python untuk cek keberadaan file dan membuat folder
 
-from .models import Parfum
+from .models import Parfum  # class Parfum (data satu produk)
 
 
 class PenyimpananCSV:
@@ -16,19 +16,30 @@ class PenyimpananCSV:
         """Simpan lokasi file CSV yang akan dipakai."""
         self.path = path
 
+    def _pemisah(self):
+        """Deteksi pemisah kolom dari baris header: ';' (Excel Indonesia) atau ','."""
+        try:
+            with open(self.path, "r", newline="", encoding="utf-8-sig") as berkas:
+                header = berkas.readline()
+        except OSError:
+            return ","
+        return ";" if ";" in header and "," not in header else ","
+
     def muat(self):
         """Baca semua parfum dari CSV (mode 'r').
 
-        Tidak pernah melempar error ke UI. Masalah dikumpulkan sebagai
-        daftar peringatan: file hilang, baris rusak, atau file tidak terbaca.
+        Tidak melempar error ke UI. Masalah dikumpulkan sebagai daftar peringatan:
+        file hilang, baris rusak, atau file tidak terbaca.
 
         Returns:
             tuple: (daftar_parfum, daftar_peringatan)
         """
         daftar, peringatan = [], []
         try:
-            with open(self.path, "r", newline="", encoding="utf-8") as berkas:
-                pembaca = csv.DictReader(berkas)
+            pemisah = self._pemisah()
+            # utf-8-sig membuang tanda BOM yang kadang ditambahkan Excel.
+            with open(self.path, "r", newline="", encoding="utf-8-sig") as berkas:
+                pembaca = csv.DictReader(berkas, delimiter=pemisah)
                 # Baris 1 adalah header, jadi data mulai dari baris 2.
                 for no_baris, baris in enumerate(pembaca, start=2):
                     try:
@@ -58,8 +69,9 @@ class PenyimpananCSV:
         Header ditulis otomatis jika file belum ada atau masih kosong.
         """
         sudah_ada = os.path.exists(self.path) and os.path.getsize(self.path) > 0
+        pemisah = self._pemisah() if sudah_ada else ","
         with open(self.path, "a", newline="", encoding="utf-8") as berkas:
-            penulis = csv.DictWriter(berkas, fieldnames=Parfum.KOLOM)
+            penulis = csv.DictWriter(berkas, fieldnames=Parfum.KOLOM, delimiter=pemisah)
             if not sudah_ada:
                 penulis.writeheader()
             penulis.writerow(parfum.ke_dict())
