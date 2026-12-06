@@ -8,8 +8,10 @@ Semua pelanggaran aturan memakai `raise ValueError` agar bisa ditangkap oleh
 KOLOM_WAJIB = ("nama", "merek", "jenis")
 
 # Nilai yang diperbolehkan untuk status ketersediaan per toko.
-STATUS_VALID = ("Tersedia", "Terbatas", "Habis", "Tidak diamati", "Belum dicek")
+STATUS_VALID = ("Tersedia", "Terbatas", "Habis", "Tidak tersedia", "Belum dicek")
 STATUS_DEFAULT = "Belum dicek"
+# Istilah lama yang masih dibaca otomatis (mis. dari file CSV versi sebelumnya).
+STATUS_ALIAS = {"tidak diamati": "Tidak tersedia"}
 
 # Nilai yang diperbolehkan untuk gender (boleh juga dikosongkan).
 GENDER_VALID = ("Pria", "Wanita", "Unisex")
@@ -72,13 +74,16 @@ def validasi_nominal(teks, nama="Nilai", minimal=1, maksimal=HARGA_MAKS):
     return nilai
 
 
-def _pilih(nilai, daftar_valid, kolom, default):
+def _pilih(nilai, daftar_valid, kolom, default, alias=None):
     """Cocokkan nilai dengan daftar yang valid (tidak peka huruf besar/kecil).
 
-    Nilai kosong diganti `default`. Nilai di luar daftar memicu ValueError.
+    Nilai kosong diganti `default`; `alias` memetakan istilah lama ke istilah baru.
+    Nilai di luar daftar memicu ValueError.
     """
     if not nilai:
         return default
+    if alias:
+        nilai = alias.get(nilai.lower(), nilai)
     peta = {v.lower(): v for v in daftar_valid}
     if nilai.lower() not in peta:
         raise ValueError(f"Kolom '{kolom}' harus salah satu dari: {', '.join(daftar_valid)}")
@@ -126,6 +131,6 @@ def validasi_parfum(data):
         raise ValueError("Isi minimal satu harga (Indomaret atau Alfamart)")
 
     for toko in ("indomaret", "alfamart"):
-        bersih[toko] = _pilih(_teks(data, toko), STATUS_VALID, toko, STATUS_DEFAULT)
+        bersih[toko] = _pilih(_teks(data, toko), STATUS_VALID, toko, STATUS_DEFAULT, STATUS_ALIAS)
 
     return bersih

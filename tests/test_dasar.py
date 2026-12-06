@@ -46,6 +46,11 @@ class TestValidasi(unittest.TestCase):
         with self.assertRaises(ValueError):
             validasi_parfum(data_contoh(gender="Robot"))
 
+    def test_status_tidak_tersedia_dan_istilah_lama_diterima(self):
+        """Uji: status 'Tidak tersedia' diterima, dan istilah lama 'Tidak diamati' diganti otomatis."""
+        self.assertEqual(validasi_parfum(data_contoh(alfamart="Tidak tersedia"))["alfamart"], "Tidak tersedia")
+        self.assertEqual(validasi_parfum(data_contoh(alfamart="tidak diamati"))["alfamart"], "Tidak tersedia")
+
     def test_status_kosong_menjadi_belum_dicek(self):
         """Uji: status kosong menjadi belum dicek."""
         self.assertEqual(validasi_parfum(data_contoh(alfamart=""))["alfamart"], "Belum dicek")

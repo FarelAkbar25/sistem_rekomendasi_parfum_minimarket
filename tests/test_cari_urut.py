@@ -160,8 +160,17 @@ class TestFilterDanRekomendasi(unittest.TestCase):
     def test_rekomendasi_gender_menambah_skor(self):
         """Uji: rekomendasi gender menambah skor."""
         hasil = dict((p.nama, s) for p, s in self.service.rekomendasikan(gender="Pria"))
-        self.assertEqual(hasil["Oud Wood"], 20 + 10)
-        self.assertEqual(hasil["Fresh Breeze"], 20)
+        self.assertEqual(hasil["Oud Wood"], 20 + 10)       # gender cocok
+        self.assertEqual(hasil["Fresh Breeze"], 20 + 10)   # Unisex cocok untuk semua gender
+        self.assertEqual(hasil["Cool Water"], 20)          # gender belum diisi: lolos tanpa poin
+
+    def test_rekomendasi_gender_lawan_dikeluarkan(self):
+        """Uji: rekomendasi gender lawan dikeluarkan."""
+        nama_pria = [p.nama for p, _ in self.service.rekomendasikan(gender="Pria")]
+        self.assertNotIn("Rose Petal", nama_pria)
+        nama_wanita = [p.nama for p, _ in self.service.rekomendasikan(gender="Wanita")]
+        self.assertNotIn("Oud Wood", nama_wanita)
+        self.assertIn("Fresh Breeze", nama_wanita)
 
     def test_rekomendasi_budget_memakai_harga_toko_pilihan(self):
         """Uji: rekomendasi budget memakai harga toko pilihan."""

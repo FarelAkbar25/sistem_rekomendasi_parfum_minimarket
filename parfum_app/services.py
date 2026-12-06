@@ -243,8 +243,10 @@ class ParfumService:
 
         Preferensi (lewat **kwargs): aroma, gender, budget (harga maksimal), toko.
 
-        Syarat wajib (jika diisi): aroma harus sama, harga <= budget (harga di toko
-        pilihan, atau harga termurah), dan parfum harus tersedia di toko yang dipilih.
+        Syarat wajib (jika diisi): aroma harus sama; gender harus cocok (parfum Unisex
+        cocok untuk semua gender, dan yang gendernya belum diisi tetap lolos tanpa poin);
+        harga <= budget (harga di toko pilihan, atau harga termurah); dan parfum harus
+        tersedia di toko yang dipilih.
         Skor: aroma cocok +50, masuk budget +30, tersedia +20 (terbatas +10),
         gender cocok +10. Skor sama diurutkan dari harga termurah.
 
@@ -269,6 +271,8 @@ class ParfumService:
         for p in self.daftar:
             if aroma and p.aroma.lower() != aroma.lower():
                 continue
+            if gender and p.gender and p.gender.lower() not in (gender.lower(), "unisex"):
+                continue  # gender lawan tidak direkomendasikan
             # Harga acuan: harga di toko pilihan, atau harga termurah jika toko bebas.
             acuan = harga_acuan(p, toko)
             if budget is not None and (acuan == 0 or acuan > budget):
@@ -282,7 +286,7 @@ class ParfumService:
             if budget is not None:
                 komponen.append(POIN_BUDGET)
             komponen.append(self._poin_ketersediaan(p, toko))
-            if gender and p.gender.lower() == gender.lower():
+            if gender and p.gender.lower() in (gender.lower(), "unisex"):
                 komponen.append(POIN_GENDER)
             hasil.append((p, hitung_total(*komponen)))
 

@@ -1,0 +1,23 @@
+PERFUME FINDER - VERSI UI MODERN
+
+1. Ekstrak ZIP ini.
+2. Buka folder rekomendasi_parfum di VS Code.
+3. Buka Terminal -> New Terminal.
+4. Jalankan:
+   python -m pip install -r requirements.txt
+5. Setelah selesai, jalankan:
+   python main.py
+
+Untuk menjalankan unit test:
+   python -m unittest discover -s tests -v
+
+Dataset data/parfum.csv tetap berisi 56 data awal.
+Logika pencarian, filter, sorting, rekomendasi, validasi, dan CSV
+tetap berada di modul parfum_app yang sudah ada.
+
+REVISI UI
+- Dashboard dan Katalog sekarang merupakan halaman terpisah; navigasi sidebar aktif.
+- Pencarian dan filter budget diperbarui otomatis ketika input berubah.
+- Pencarian katalog menerima nominal harga, misalnya 25000, 25.000, atau Rp 25.000.
+- Saat filter/pencarian diubah, aplikasi kembali menampilkan hasil katalog, bukan rekomendasi lama.
+- Algoritma rekomendasi dan service inti tetap dipertahankan.
